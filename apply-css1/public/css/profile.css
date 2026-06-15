@@ -12,3 +12,10 @@ header {
     text-align: center;
     padding: 20px;
 }
+
+section {
+    background-color: cyan;
+    color: red;
+    font-size: 1.2em;
+    padding: 20px;
+}
