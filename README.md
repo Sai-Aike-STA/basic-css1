@@ -6,4 +6,4 @@ Assignment: **Apply CSS 1**
 
 Local repo name: `csx4107-w2-css-intro`
 
-Link to hosted site: https://sai-aike-sta.github.io/basic-css1/apply-css1/index.html
+Link to hosted site: https://sai-aike-sta.github.io/basic-css1/index.html
